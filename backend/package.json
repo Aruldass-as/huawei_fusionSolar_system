@@ -1,0 +1,20 @@
+{
+  "name": "huawei-fusionsolar-backend",
+  "version": "1.0.0",
+  "description": "Backend for PV surplus heating optimization with Huawei FusionSolar Northbound API",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "db:migrate": "node src/db/migrate.js",
+    "worker": "node src/workers/fusionsolar-worker.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "pg": "^8.11.3"
+  }
+}
