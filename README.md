@@ -115,6 +115,3 @@ docs/
 | `FUSIONSOLAR_STATION_COOLDOWN_SEC` | Min seconds between requests per station (default 60). |
 | `FUSIONSOLAR_MAX_CONCURRENT` | Max concurrent API requests (default 1). |
 
-## License
-
-MIT.
